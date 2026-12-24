@@ -156,7 +156,7 @@
   .login-box button:hover { background: var(--accent-hover); }
   .login-box button:active { transform: scale(.97); }
 
-  /* ===== ОСНОВНОЙ ИНТЕРФЕЙС (скрыт до входа) ===== */
+  /* ===== ОСНОВНОЙ ИНТЕРФЕЙС ===== */
   .app { display: none; }
   .app.visible { display: block; }
 
@@ -576,9 +576,9 @@
   <div class="login-box">
     <h2>🔐 Вход в дневник 7Б</h2>
     <label for="loginUser">Логин</label>
-    <input id="loginUser" type="text" autocomplete="username" placeholder="admin101">
+    <input id="loginUser" type="text" autocomplete="username">
     <label for="loginPass">Пароль</label>
-    <input id="loginPass" type="password" autocomplete="current-password" placeholder="••••••••">
+    <input id="loginPass" type="password" autocomplete="current-password">
     <div class="login-error" id="loginError"></div>
     <button id="btnLogin">Войти</button>
   </div>
